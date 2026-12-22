@@ -20,7 +20,7 @@
 <link rel="stylesheet" href="css/app.css?v=11">
 <script>document.documentElement.classList.add('js');</script>
 <style>
-:root{--fx1:#D7262E;--fx2:#1C1C1E;--fx3:#F4F1EC;--v12-onfx:#ffffff}
+:root{--fx1:#D7262E;--fx2:#1C1C1E;--fx3:#F4F1EC}
 
 :root{--bg:#F4F1EC;--red:#D7262E;--ink:#1C1C1E;--mut:#6A6864;--line:rgba(28,28,30,.18);--disp:'Unbounded',Arial,sans-serif;--body:'Golos Text',Arial,sans-serif;--mq-bg:#1C1C1E;--mq-fg:#F4F1EC}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -128,9 +128,9 @@ h1 em{font-style:normal;color:var(--red)}
 @media(max-width:640px){.wrap,.hdr-in{width:calc(100% - 32px)}.revs{grid-template-columns:1fr}.slist{grid-template-columns:1fr}.strip{grid-template-columns:1fr}.strip div{border-left:0;border-top:2px solid var(--ink)}.strip div:first-child{border-top:0}.gal{grid-template-columns:1fr 1fr}.gt:nth-child(1){grid-column:span 2;grid-row:auto}.gt:nth-child(1) img{aspect-ratio:3/2;height:auto}.hero{padding-top:100px}}
 
 </style>
-<link rel="stylesheet" href="css/fx12.css?v=12">
+<link rel="stylesheet" href="css/fx13.css?v=13">
 </head>
-<body data-v12-decor="stripes">
+<body>
 <div id="prog" aria-hidden="true"></div>
 
 <header class="hdr" data-hdr>
@@ -144,7 +144,6 @@ h1 em{font-style:normal;color:var(--red)}
 
 <main id="top">
 <section class="hero">
-<div class="v12-art" aria-hidden="true"><span class="v12-orb v12-orb--a"></span><span class="v12-orb v12-orb--b"></span><span class="v12-orb v12-orb--c"></span><span class="v12-ring"></span>NaNNaNNaN</div>
   <div class="wrap hg">
     <div data-boot>
       <span class="kn">Красноярск · улица Славы, 7</span>
@@ -157,8 +156,6 @@ h1 em{font-style:normal;color:var(--red)}
       <img src="img/krasklining/hero-sm.webp" srcset="img/krasklining/hero-sm.webp 800w, img/krasklining/hero-lg.webp 1600w" sizes="(max-width:1040px) 100vw, 46vw" width="800" height="640" alt="КрасКлининг — мойка окон до и после">
       <span class="hm-tag">5,0 · 7 оценок</span>
     </figure>
-    <figure class="v12-photo" aria-hidden="true"><img src="img/krasklining/g02-sm.webp" alt="" loading="lazy" width="320" height="272"></figure>
-    <svg class="v12-stamp" viewBox="0 0 140 140" aria-hidden="true" focusable="false"><defs><path id="v12st-krasklining" d="M70,70 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs><circle cx="70" cy="70" r="68" fill="var(--fx1)"/><circle cx="70" cy="70" r="45" fill="none" stroke="var(--v12-onfx)" stroke-opacity=".38" stroke-width="1.2"/><text><textPath href="#v12st-krasklining" startOffset="0">КРАСКЛИНИНГ · 2ГИС 5,0 · КРАСНОЯРСК ·</textPath></text><path class="v12-stamp-star" d="M70 53c2.4 10.6 6.4 14.6 17 17-10.6 2.4-14.6 6.4-17 17-2.4-10.6-6.4-14.6-17-17 10.6-2.4 14.6-6.4 17-17Z"/></svg>
   </div>
   <div class="fx-mq" aria-hidden="true"><div class="fx-mq-track"><div class="fx-mq-g"><span>Квартиры</span><i>■</i><span>Магазины</span><i>■</i><span>ТРЦ</span><i>■</i><span>Офисы</span><i>■</i><span>Ночной формат</span><i>■</i><span>Пн–сб 08:00–20:00</span><i>■</i><span>5,0 на 2ГИС · 7 оценок</span><i>■</i><span>Квартиры</span><i>■</i><span>Магазины</span><i>■</i><span>ТРЦ</span><i>■</i><span>Офисы</span><i>■</i><span>Ночной формат</span><i>■</i><span>Пн–сб 08:00–20:00</span><i>■</i><span>5,0 на 2ГИС · 7 оценок</span><i>■</i></div><div class="fx-mq-g"><span>Квартиры</span><i>■</i><span>Магазины</span><i>■</i><span>ТРЦ</span><i>■</i><span>Офисы</span><i>■</i><span>Ночной формат</span><i>■</i><span>Пн–сб 08:00–20:00</span><i>■</i><span>5,0 на 2ГИС · 7 оценок</span><i>■</i><span>Квартиры</span><i>■</i><span>Магазины</span><i>■</i><span>ТРЦ</span><i>■</i><span>Офисы</span><i>■</i><span>Ночной формат</span><i>■</i><span>Пн–сб 08:00–20:00</span><i>■</i><span>5,0 на 2ГИС · 7 оценок</span><i>■</i></div></div></div>
   <div class="strip">
@@ -258,11 +255,7 @@ h1 em{font-style:normal;color:var(--red)}
     <span>© <span data-year></span> «КрасКлининг» — клининговая компания в Красноярске.</span>
     <span>Данные и отзывы — из карточки на <a href="https://2gis.ru/krasnoyarsk/firm/70000001119054793" target="_blank" rel="noopener">2ГИС</a>. Не является публичной офертой.</span>
   </div>
-
-<div class="v12-word" aria-hidden="true">КрасКлининг</div>
 </footer>
-
-<div class="v12-side" aria-hidden="true">Красноярск · клининг · 2ГИС 5,0</div>
 
 <div class="mbar" role="group" aria-label="Быстрая связь">
   <a href="tel:+79131779585">Позвонить</a>
@@ -272,6 +265,5 @@ h1 em{font-style:normal;color:var(--red)}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Клининговая компания «КрасКлининг»","url":"https://fitfuuxdev.github.io/krasklining/","image":"https://fitfuuxdev.github.io/krasklining/img/krasklining/og.jpg","telephone":"+79131779585","address":{"@type":"PostalAddress","streetAddress":"улица Славы, 7","addressLocality":"Красноярск","postalCode":"660132","addressRegion":"Красноярский край","addressCountry":"RU"},"geo":{"@type":"GeoCoordinates","latitude":"56.111617","longitude":"92.920488"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"5","reviewCount":"7","bestRating":"5"},"priceRange":"₽₽","openingHours":["пн–сб 08:00–20:00"],"sameAs":["https://wa.me/79131779585","https://t.me/+79131779585","https://vk.ru/club242392825"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"КрасКлининг","item":"https://fitfuuxdev.github.io/krasklining/"}]}</script>
 <script src="js/app.js?v=11" defer></script>
-<script src="js/fx12.js?v=12" defer></script>
 </body>
 </html>
